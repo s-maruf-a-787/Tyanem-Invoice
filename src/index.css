@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* PDF print helpers (optional) */
+@media print {
+  .no-print { display: none !important; }
+  .break-inside-avoid { break-inside: avoid; }
+}
